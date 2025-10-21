@@ -74,7 +74,7 @@ public class WeightingFactor<T> extends ProxyFactor<T> {
     }
 
     /**
-     * Build a new weighting factor with the specified inner factor.
+     * 指定された内部係数を使用して新しい重み係数を構築します。
      *
      * @param innerFactor inner factor to compose (sum) with the per-neighbor weights.
      */

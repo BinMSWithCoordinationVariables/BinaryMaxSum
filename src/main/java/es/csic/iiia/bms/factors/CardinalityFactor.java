@@ -107,15 +107,18 @@ public class CardinalityFactor<T> extends AbstractFactor<T> {
         constraintChecks += size;
 
         // Sort them from best to worst
+        // それらを最高から最悪へと並べ替えます
         Collections.sort(values, Collections.reverseOrder());
 
         // Prepare the reverse index
+        // 逆インデックスを準備します
         int[] reverseIndex = new int[size];
         for (i=0; i<size; i++) {
             reverseIndex[values.get(i).idx] = i;
         }
 
         // Cumulative sums
+        // 累積和
         double[] cum_ws    = new double[size+1];
         double[] cum_w_s_1 = new double[size+1];
         double[] cum_w_s0  = new double[size+1];

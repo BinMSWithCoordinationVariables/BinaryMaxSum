@@ -67,11 +67,11 @@ public class VariableFactor<T> extends AbstractFactor<T> {
     }
 
     /**
-     * Computes and sends the messages of this factor, using the formula:
+     * この因子のメッセージを計算し送信する。計算式は以下の通り：
      *
      * \nu_{n_i} =  [ \sum_{n_j \in N} \nu_{n_j} ] - \nu_{n_i}
      *
-     * where N is the set of neighbors of this factor.
+     * ここで N はこの因子の隣接要素の集合である。
      *
      * @return number of Constraint Checks performed by this node.
      */

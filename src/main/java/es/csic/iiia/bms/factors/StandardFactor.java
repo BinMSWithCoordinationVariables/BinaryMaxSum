@@ -146,6 +146,27 @@ public class StandardFactor<T> extends AbstractFactor<T> {
         return max;
     }
 
+    /**
+     *
+     * nVar:    nei1 -> nei0
+     * nVarIdx: 01 -> 10
+     * 
+     * | nei0 | nei1 | value
+     * ---------------------
+     * | 0    | 0    |  0
+     * | 0    | 1    |  1
+     * | 1    | 0    |  2
+     * | 1    | 1    |  3
+     * 
+     * idx = nei0 nei1 (2進数)
+     * ex: idx=10, nVarIdx=01, idx & nVarIdx = 0
+     *
+     * @param idx
+     * @param neighbor
+     * @param neighbors
+     * @param messages
+     * @return
+     */
     private double computeUtil(int idx, T neighbor, List<T> neighbors, double[] messages) {
         int nVar = neighbors.size()-1, nVarIdx = 1;
         double value = potential.values[idx];
